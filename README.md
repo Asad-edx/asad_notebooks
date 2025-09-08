@@ -80,6 +80,3 @@ Correlation Heatmap
 Asad Abbas
 GitHub: @Asad-edx
 Email: abbass.asad@gmail.com
-Email: your.email@example.com
-
-📜 License
