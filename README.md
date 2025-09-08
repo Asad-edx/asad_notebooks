@@ -52,8 +52,6 @@ Exploratory Visualization – univariate, bivariate, and multivariate plots
 To run this project locally:
 
 1️⃣ Clone the repository
-git clone https://github.com/your-username/eda-with-python-pandas.git
-cd eda-with-python-pandas
 
 2️⃣ Create and activate a virtual environment (recommended)
 python -m venv venv
